@@ -1,3 +1,4 @@
+"use client";
 import { useState } from "react";
 import { Card, CardHeader, CardTitle } from "@/components/ui/card";
 
